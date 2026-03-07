@@ -32,7 +32,9 @@ You will see a list of generated accounts. In the CONFETTY framework they are us
 
 - **Account 0**: Default CONFETTY account.
 - **Accounts 1–4**: Used as **Certifiers**.
-- **Accounts from 5 onward** can be used as participants. In this setup, based on the running example described in the paper, the following accounts are used (as indicated by the labels in parentheses):
+- **Accounts from 5 onward** can be used as participants.
+
+In this setup, based on the running example described in the paper, the following accounts are used (as indicated by the labels in parentheses):
 
   - **Account 6** → Radiology  
   - **Account 7** → Patient  
