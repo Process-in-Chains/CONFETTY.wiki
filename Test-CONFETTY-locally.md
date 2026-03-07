@@ -162,7 +162,7 @@ Since you are currently logged in as **Radiology**:
 
 To assign the remaining roles, you must switch MetaMask accounts and log in again with the new account.
 
-1. Go to (edit the URL):
+1. Go to:
 
 ```
 http://localhost:8081/ChorChain/
