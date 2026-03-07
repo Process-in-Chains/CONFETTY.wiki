@@ -38,7 +38,7 @@ You will see a list of generated accounts. In the CONFETTY framework, they are u
 - **Accounts 1–4**: Used as **Certifiers**.
 - **Account 5 onward** can be used as process participants.
 
-In this setup, based on the running example described in the paper, the following accounts are used (as indicated by the MetaMask labels in parentheses):
+In this setup, based on the Running Example described in the paper, the following accounts are used (as indicated by the MetaMask labels in parentheses):
 
   - **Account 6** → Radiology  
   - **Account 7** → Patient  
