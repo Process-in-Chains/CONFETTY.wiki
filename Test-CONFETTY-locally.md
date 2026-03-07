@@ -3,7 +3,7 @@
 1. Install the MetaMask browser extension:
 
    ```
-   https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn
+   https://metamask.io/download
    ```
 
    **Seed (ACCOUNTS & KEYS):**
