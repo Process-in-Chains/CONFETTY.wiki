@@ -18,7 +18,7 @@ Next, run:
 sudo chmod 666 /var/run/docker.sock
 ```
 
-> **Note:** The command above gives all users permission to access Docker. A more common and safer approach is to add your user to the Docker group.
+> **Note:** The command above gives all users permission to access Docker.
 
 ## Download and run the CONFETTY container
 
