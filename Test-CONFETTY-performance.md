@@ -15,9 +15,7 @@ If your CONFETTY container is not running, execute:
     ```
     docker start confetty_container
     ```
-
     Then enter the container:
-
     ```
     docker exec -it confetty_container bash
     ```
