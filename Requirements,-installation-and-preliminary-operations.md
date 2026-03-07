@@ -8,8 +8,7 @@ In this tutorial, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**
    https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn
    ```
 
----
-   - **Seed (ACCOUNTS & KEYS):**
+   **Seed (ACCOUNTS & KEYS):**
      ```
      control pulse code indoor off imitate uncover lesson fragile isolate fault blast
      ```
