@@ -14,7 +14,7 @@ In this tutorial, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**
      control pulse code indoor off imitate uncover lesson fragile isolate fault blast
      ```
 
->**Info**:  The first generated address is the default `ChorChain` and serves as the **Attribute Certifier**. The second, third, fourth, and fifth addresses are used as **Authorities**.
+>**Info**:  The first generated address is the default `CONFETTY` account and serves as the **Attribute Certifier**. The second, third, fourth, and fifth addresses are used as **Certifiers**.
 
 
 ## 9. Install Ubuntu in WSL2 (Windows 11)
