@@ -217,7 +217,7 @@ The process can now be executed.
 
 #### Step 1: Patient sends the medical prescription
 
-1. Switch to **Account 7 (Patient)** using the [**account switching procedure described above**](#switching-accounts-in-metamask).
+1. Switch to **Account 7 (Patient)** by going back to ```http://localhost:8081/ChorChain/``` and logging in with the correct account.
 2. Go to the **Execution Page**.
 3. Select the correct BPMN instance.
 
@@ -240,7 +240,7 @@ To do this:
 
 #### Step 2: Radiology reads the message
 
-1. Switch to **Account 6 (Radiology)** using the same [**account switching procedure**](#switching-accounts-in-metamask).
+1. Switch to **Account 6 (Radiology)** by going back to ```http://localhost:8081/ChorChain/``` and logging in with the correct account.
 2. Go to the **Execution Page**.
 3. Select the correct instance.
 
@@ -263,7 +263,7 @@ Remember to select **Encrypted** before sending the message to limit the number 
 
 #### Step 3: Ward processes the request
 
-1. Switch to **Account 8 (Ward)** using the same [**account switching procedure**](#switching-accounts-in-metamask).
+1. Switch to **Account 8 (Ward)** by going back to ```http://localhost:8081/ChorChain/``` and logging in with the correct account.
 2. Go to the **Execution Page**.
 3. Select the correct instance.
 
