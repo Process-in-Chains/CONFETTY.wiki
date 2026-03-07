@@ -1,8 +1,10 @@
-This Wiki page contains the steps to test CONFETTY locally.
+This Wiki page contains the steps required to test CONFETTY locally.
 
 In this section, we explain how to execute the **Running Example** presented in the paper.
 
 Please ensure that you have completed the steps in the [**Requirements, Installation, and Preliminary Operations section**](https://github.com/Process-in-Chains/CONFETTY/wiki/Requirements,-installation-and-preliminary-operations) before proceeding with the tests.
+
+---
 
 ## MetaMask Installation
 
@@ -13,7 +15,7 @@ Please ensure that you have completed the steps in the [**Requirements, Installa
     ```
 
 2. After the installation:
-   - Pin the MetaMask extension to the browser toolbar (to facilitate its use).
+   - Pin the MetaMask extension to the browser toolbar to facilitate its use.
    - Open MetaMask.
    - Click **"I have an existing wallet"**.
    - Select **"Import using Secret Recovery Phrase"**.
@@ -24,22 +26,26 @@ Please ensure that you have completed the steps in the [**Requirements, Installa
     control pulse code indoor off imitate uncover lesson fragile isolate fault blast
     ```
 
-    > **Note:** Later, Ganache will be started using the same Secret Recovery Phrase. This ensures that the accounts generated in MetaMask match those funded with ETH in the local blockchain.
+    > **Note:** 
+    >Later, Ganache will be started using the same Secret Recovery Phrase. 
+    >This ensures that the accounts generated in MetaMask match those funded with ETH in the local blockchain.
 
 4. Set up a password, complete the setup, and open the wallet.
 
-You will see a list of generated accounts. In the CONFETTY framework they are used as follows:
+You will see a list of generated accounts. In the CONFETTY framework, they are used as follows:
 
 - **Account 0**: Default CONFETTY account.
 - **Accounts 1–4**: Used as **Certifiers**.
-- **Accounts from 5 onward** can be used as participants.
+- **Account 5 onward** can be used as participants.
 
-In this setup, based on the running example described in the paper, the following accounts are used (as indicated by the Metamask labels in parentheses):
+In this setup, based on the running example described in the paper, the following accounts are used (as indicated by the MetaMask labels in parentheses):
 
   - **Account 6** → Radiology  
   - **Account 7** → Patient  
   - **Account 8** → Ward  
   - **Account 9** → Insurance
+
+---
 
 ## Initialize the Framework
 
@@ -48,6 +54,8 @@ If your CONFETTY container is not running, execute:
 ```
 docker start confetty_container
 ```
+
+Then enter the container:
 
 ```
 docker exec -it confetty_container bash
@@ -68,7 +76,9 @@ This script automatically performs the following operations:
 - Deploys the **CONFETTY smart contracts** on the blockchain.
 - Starts **IPFS**.
 - Builds and starts the frontend server **Tomcat**.
-- Starts APIs required to communicate with the **Confidentiality Interface**.
+- Starts the APIs required to communicate with the **Confidentiality Interface**.
+
+---
 
 ## Frontend Execution
 
@@ -118,7 +128,8 @@ Go to the **Modeler** page in the frontend.
 
 1. Click **Import Model**.
 2. Select the downloaded `x-ray.xml` file.
-3. Give it a name and click **Save Model** to store it in the CONFETTY database.
+3. Assign it a name.
+4. Click **Save Model** to store it in the CONFETTY database.
 
 ---
 
@@ -156,6 +167,8 @@ To assign the remaining roles, you must switch MetaMask accounts and log in agai
 ```
 http://localhost:8081/ChorChain/
 ```
+
+Then:
 
 2. In **MetaMask**, select the account corresponding to the participant you want to register (for example **Account 7 (Patient)**).
 3. Perform **Sign up** again using the new Ethereum address.
@@ -199,6 +212,8 @@ After these steps, the process instance is deployed on chain.
 ### Execute the Process
 
 The choreography can now be executed.
+
+---
 
 #### Step 1: Patient sends the medical prescription
 
