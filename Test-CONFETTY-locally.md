@@ -1,4 +1,4 @@
-This Wiki page contains the steps required to test CONFETTY locally.
+This Wiki page contains the steps required to test CONFETTY locally through the frontend web application.
 
 In this section, we explain how to execute the **Running Example** presented in the paper.
 
