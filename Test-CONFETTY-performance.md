@@ -4,7 +4,7 @@ Please ensure that you have completed the steps in the [**Requirements, Installa
 
 ## Overview
 
-The CONFETTY Evaluation Tool runs a series of tests that analyze gas costs and execution times for various process configurations. The tests include:
+The CONFETTY Evaluation Tool runs a series of tests that analyze gas costs and execution times for various process configurations. The tests are described in [this paper](https://arxiv.org/pdf/2412.05737) and they include:
 - **X-ray tests** for the number of writing participants, message size, and process size.
 - **Synthesis tests** including parallel split, parallel split & join, exclusive split, and exclusive split & join.
 - A test with three state-of-the-art processes.
