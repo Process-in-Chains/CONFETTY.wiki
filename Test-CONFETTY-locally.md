@@ -1,4 +1,4 @@
-This Wiki page contains the steps to test CONFETTY locally.
+This Wiki page contains the steps to test CONFETTY locally. In this section, we explain how to execute the **Running Example** presented in the paper.
 
 Please ensure that you have completed the steps in the [**Requirements, Installation, and Preliminary Operations section**](https://github.com/Process-in-Chains/CONFETTY/wiki/Requirements,-installation-and-preliminary-operations) before proceeding with the tests.
 
@@ -53,7 +53,9 @@ At this stage, you should see a terminal prompt as `root` inside the container.
 
 Now execute:
 
-    ./web_init.sh
+```
+./web_init.sh
+```
 
 This script automatically performs the following operations:
 
@@ -62,4 +64,216 @@ This script automatically performs the following operations:
 - Deploys the **CONFETTY smart contracts** on the blockchain.
 - Starts **IPFS**.
 - Builds and starts the frontend server **Tomcat**.
-- Starts APIs required to communicate with the Confidentiality Interface.
+- Starts APIs required to communicate with the **Confidentiality Interface**.
+
+## Frontend Execution
+
+Once the framework has been initialized, you can interact with CONFETTY through the frontend.
+
+Open your browser and navigate to:
+
+```
+http://localhost:8081/ChorChain/
+```
+
+### Login as Radiology
+
+1. Open **MetaMask**.
+2. From the account selector (top left), choose **Account 6 (Radiology)**.
+3. Copy the Ethereum address of this account.
+
+On the CONFETTY webpage:
+
+1. Go to the **"Sign up or Create account"** section.
+2. Paste the copied Ethereum address.
+3. Then go to the **Login** section and log in.
+
+After logging in, you will see three main sections at the top of the interface:
+
+- **Home Page**
+- **Modeler**
+- **Execution Page**
+
+---
+
+### Import the Running Example Model
+
+To execute the running example described in the paper, download the BPMN choreography model from:
+
+```
+https://github.com/Process-in-Chains/CONFETTY/tree/main/Evaluation%20Tool/data/models
+```
+
+Download the file:
+
+```
+x-ray.xml
+```
+
+Return to the **Modeler** page in the frontend.
+
+1. Click **Import Model**.
+2. Select the downloaded `x-ray.xml` file.
+3. Click **Save Model** to store it in the CONFETTY database.
+
+---
+
+### Create a Process Instance
+
+1. Go to the **Home Page**.
+2. On the left side, you will see the name of the imported model.
+3. Click on the model.
+4. Click **Create instance**.
+5. Then click **Create instances** again to confirm.
+
+A new process instance is now created.
+
+---
+
+### Subscribe Participants to Roles
+
+Each participant must subscribe to their role in the choreography.
+
+#### Radiology
+
+Since you are currently logged in as **Radiology**:
+
+1. Subscribe to the **Radiology** role.
+2. Sign the **MetaMask transaction** when prompted.
+
+---
+
+### Switching Accounts in MetaMask
+
+To assign the remaining roles, you must switch MetaMask accounts and log in again with the new account.
+
+1. Open again:
+
+```
+http://localhost:8081/ChorChain/
+```
+
+2. In **MetaMask**, select the account corresponding to the participant you want to register (for example **Account 7 (Patient)**).
+3. Perform **Sign up** again using the new Ethereum address.
+4. Log in to the frontend.
+
+These steps allow the other participant to subscribe to their roles.
+
+---
+
+#### Patient
+
+After performing the account switching procedure described above using **Account 7 (Patient)**:
+
+1. Open the previously created model instance.
+2. Subscribe to the **Patient** role.
+3. Sign the MetaMask transaction.
+
+---
+
+#### Ward and Insurance
+
+Repeat the same **account switching procedure** for the remaining roles:
+
+- **Account 8 → Ward**
+- **Account 9 → Insurance**
+
+For each participant:
+
+1. Switch the MetaMask account.
+2. Perform **Sign up** and **Login**.
+3. Open the instance.
+4. Subscribe to the corresponding role.
+
+---
+
+### Complete the Instance
+
+After all roles have subscribed, a new button will appear:
+
+```
+Complete instance
+```
+
+1. Click **Complete instance**.
+2. A table will appear.
+3. Click **Instantiate on-chain**.
+
+You will be asked to sign two blockchain transactions in MetaMask.
+
+> **Note:**  
+> In this table it is also possible to add additional readers (for example the **Ministry of Health**) by clicking **Add reader**.
+
+After these steps, the process instance is deployed on chain.
+
+---
+
+### Execute the Process
+
+The choreography can now be executed.
+
+#### Step 1: Patient sends the medical prescription
+
+1. Switch to **Account 7 (Patient)** using the **account switching procedure described above**.
+2. Go to the **Execution Page**.
+3. Select the correct BPMN instance.
+
+You will see the choreography diagram and the currently enabled action.
+
+The **Patient** can send the message:
+
+```
+medicalPrescription
+```
+
+To do this:
+
+1. Insert the message data in the input box.
+2. Select **Encrypted** so that only **Radiology** can read the message.
+3. Click **Send message**.
+4. Sign the MetaMask transaction.
+
+---
+
+#### Step 2: Radiology reads the message
+
+1. Switch to **Account 6 (Radiology)** using the same **account switching procedure**.
+2. Go to the **Execution Page**.
+3. Select the correct instance.
+
+Radiology can now read the encrypted **medicalPrescription**.
+
+1. Click **Read message**.
+2. Sign the MetaMask transaction.
+
+On the right side of the interface you will see the decrypted payload.
+
+Radiology can now continue the execution by sending the next message:
+
+```
+requestId
+```
+
+Remember to select **Encrypted** before sending the message.
+
+---
+
+#### Step 3: Ward processes the request
+
+1. Switch to **Account 8 (Ward)** using the same **account switching procedure**.
+2. Go to the **Execution Page**.
+3. Select the correct instance.
+
+The **Ward** can:
+
+1. Read the `requestId` message.
+2. Send the `accepted` message.
+
+Since this message is evaluated by an **XOR gateway**, it should not be encrypted.  
+Leave the **Encrypted** checkbox unchecked.
+
+---
+
+### Continue the Execution
+
+By repeating the same pattern (switching accounts and executing the enabled actions), the entire choreography can be executed until completion.
