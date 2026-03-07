@@ -1,59 +1,45 @@
-In this tutorial, CONFETTY was set up on **Windows 11** using **Ubuntu in WSL2**.
+All the following steps have been tested on a machine running with the Linux distribution Ubuntu.
 
-## 1. MetaMask
+## Install Docker
 
-1. Install the MetaMask browser extension:
+First, install Docker. Run:
+```terminal
+curl -fsSL https://get.docker.com -o get-docker.sh
+```
+Then run:
+```terminal
+sudo sh get-docker.sh
+```
 
-   ```
-   https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn
-   ```
+(alternatively, you can install Docker using the APT sources as described on the [Docker website](https://docs.docker.com/engine/install/)).
 
-   **Seed (ACCOUNTS & KEYS):**
-     ```
-     control pulse code indoor off imitate uncover lesson fragile isolate fault blast
-     ```
+Next, run:
+```terminal
+sudo chmod 666 /var/run/docker.sock
+```
 
->**Info**:  The first generated address is the default `CONFETTY` account and serves as the **Attribute Certifier**. The second, third, fourth, and fifth addresses are used as **Certifiers**.
+> **Note:** The command above gives all users permission to access Docker. A more common and safer approach is to add your user to the Docker group.
 
+## Download and run the CONFETTY container
 
-## 9. Install Ubuntu in WSL2 (Windows 11)
+Download the Docker image for CONFETTY stored 
+at the [Docker Hub](https://hub.docker.com/repository/docker/michelekryston/confetty/general) with the command:
+```terminal
+docker pull michelekryston/confetty:latest
+```
 
-1. Open PowerShell as **Administrator** and run:
-   ```
-   wsl --install
-   ```
+After that, start a container from the downloaded image. To do this, run:
+```terminal
+docker run -it --name confetty_container --network host michelekryston/confetty:latest bash
+```
+At this stage, you should see a prompt as `root` inside the container.
 
-2. Start Ubuntu:
-   ```
-   wsl.exe -d Ubuntu
-   ```
+> **Note:**  
+> To run a previously created container again, execute `docker start confetty_container`, then run `docker exec -it confetty_container bash`.  
+> This allows you to open multiple independent consoles within the same container.
 
-3. Choose a username and password.
+---
 
-4. In Ubuntu, run the following commands:
-
-   1. Create a new folder named `Docker` and change directory to it:
-      ```
-      mkdir Docker
-      cd Docker
-      ```
-
-   2. Download and install Docker, then pull the MARTSIA image:
-      ```
-      curl -fsSL https://get.docker.com -o get-docker.sh && \
-      sudo sh get-docker.sh && \
-      sudo chmod 666 /var/run/docker.sock && \
-      docker pull apwbs/martsia:martsia_ethereum
-      ```
-
-   3. Deploy the smart contracts (Replace `$path` with the absolute path to your CONFETTY folder):
-      ```
-      docker run -it --name martsia_ethereum_container --network host \
-      -v $path/Confidentiality\ Manager:/MARTSIA-KoB-API \
-      006be17f8d0c \
-      bash -c "cd /MARTSIA-KoB-API/sh_files && \
-      sh deployment.sh; exec bash"
-      ```
 👉 You're all set!
 
 - [Start testing CONFETTY locally](https://github.com/Process-in-Chains/CONFETTY/wiki/Test-CONFETTY-locally)
