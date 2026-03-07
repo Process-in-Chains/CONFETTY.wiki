@@ -281,7 +281,7 @@ By repeating the same pattern (switching accounts and executing the enabled acti
 
 ---
 
-### Experiment with Other BPMN Processes
+## Experiment with Other BPMN Processes
 
 The scenario presented here illustrates the **Running Example** described in the paper.
 
