@@ -23,7 +23,7 @@ sudo chmod 666 /var/run/docker.sock
 ## Download and run the CONFETTY container
 
 Download the Docker image for CONFETTY stored 
-at the [Docker Hub](https://hub.docker.com/repository/docker/michelekryston/confetty/general) with the command:
+on [Docker Hub](https://hub.docker.com/repository/docker/michelekryston/confetty/general) with the command:
 ```terminal
 docker pull michelekryston/confetty:latest
 ```
