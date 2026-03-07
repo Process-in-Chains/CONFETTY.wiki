@@ -1,4 +1,4 @@
-This Wiki page contains the steps to test CONFETTY locally.
+This Wiki page contains the steps to test CONFETTY performance locally through automatic scripts.
 
 Please ensure that you have completed the steps in the [**Requirements, Installation, and Preliminary Operations section**](https://github.com/Process-in-Chains/CONFETTY/wiki/Requirements,-installation-and-preliminary-operations) before proceeding with the tests.
 
