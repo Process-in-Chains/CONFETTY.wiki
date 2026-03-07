@@ -285,4 +285,4 @@ By repeating the same pattern (switching accounts and executing the enabled acti
 
 The scenario presented here illustrates the **Running Example** described in the paper.
 
-Feel free to test CONFETTY with any BPMN choreography of your choice by importing or drawing different models!
+Feel free to test CONFETTY with any BPMN choreography of your choice by importing or drawing different models.:)
