@@ -9,15 +9,47 @@ The CONFETTY Evaluation Tool runs a series of tests that analyze gas costs and e
 - **Synthesis tests** including parallel split, parallel split & join, exclusive split, and exclusive split & join.
 - A test with three state-of-the-art processes.
 
+## Initialize the Framework
+
+If your CONFETTY container is not running, execute:
+
+    docker start confetty_container
+    docker exec -it confetty_container bash
+
+At this stage, you should see a terminal prompt as `root` inside the container.
+
+Now execute:
+
+    ./test_init.sh
+
+This script automatically performs the following operations:
+
+- Starts the local blockchain **Ganache** with predefined accounts.
+- Starts **MongoDB** to store server information.
+- Deploys the **CONFETTY smart contracts** on the blockchain.
+- Starts **IPFS**.
+- Builds and starts the frontend server **Tomcat**.
+
 ## Python Tests
 
-The Python tests are executed from PowerShell. Inside the `\CONFETTY\Evaluation Tool` folder, the `test_Auto.py` script will:
+To execute the Python scripts, open another console in the Docker container:
+
+    docker exec -it confetty_container bash
+
+Then change directory to **Evaluation Tool**:
+
+    cd CONFETTY/Evaluation\ Tool
+
+Here you will find the `test_Auto.py` script. This script will:
+
 - Generate the required JSON test inputs.
 - Start the confidentiality API.
 - Execute each test case 5 times.
 - Create two Excel files in the `table_Output` folder:
   - `costs.xlsx` for gas cost measurements.
   - `timings.xlsx` for execution time measurements.
+
+The following section lists the possible tests to execute.
 
 ### Test Cases
 
