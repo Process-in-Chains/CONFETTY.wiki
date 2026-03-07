@@ -257,7 +257,7 @@ Radiology can now continue the execution by sending the next message:
 requestId
 ```
 
-Remember to select **Encrypted** before sending the message to limit the number of readers
+Remember to select **Encrypted** before sending the message to limit the number of readers.
 
 ---
 
@@ -267,13 +267,11 @@ Remember to select **Encrypted** before sending the message to limit the number 
 2. Go to the **Execution Page**.
 3. Select the correct instance.
 
-The **Ward** can:
+The **Ward** can read the `requestId` message.
 
-1. Read the `requestId` message.
-2. Send the `accepted` message.
+Then, it can send the `accepted` message. The **Encrypted** checkbox must be left unchecked.
 
-Leave the **Encrypted** checkbox unchecked.
-Since this message is evaluated by an **XOR gateway**, it should not be encrypted.  
+Since this message is evaluated by an **XOR gateway**, it should not be encrypted.
 
 ---
 
