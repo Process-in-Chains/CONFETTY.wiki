@@ -278,3 +278,13 @@ Since this message is evaluated by an **XOR gateway**, it should not be encrypte
 ### Continue the Execution
 
 By repeating the same pattern (switching accounts and executing the enabled actions), the entire choreography can be executed until completion.
+
+---
+
+---
+
+### Experiment with Other BPMN Processes
+
+The scenario presented here illustrates the **Running Example** described in the paper.
+
+Feel free to test CONFETTY with any BPMN choreography of your choice by importing or drawing different models!
