@@ -30,7 +30,7 @@ Please ensure that you have completed the steps in the [**Requirements, Installa
 
 You will see a list of generated accounts. In the CONFETTY framework they are used as follows:
 
-- **Account 0**: Default CONFETTY account, used as the **Attribute Certifier**.
+- **Account 0**: Default CONFETTY account.
 - **Accounts 1–4**: Used as **Certifiers**.
 - **Accounts from 5 onward** can be used as participants. In this setup, based on the running example described in the paper, the following accounts are used (as indicated by the labels in parentheses):
 
