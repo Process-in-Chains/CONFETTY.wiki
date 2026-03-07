@@ -2,11 +2,11 @@ All the following steps have been tested on a machine running with the Linux dis
 
 ## Install Docker
 
-First, install Docker. Run:
+First, download Docker. Run:
 ```terminal
 curl -fsSL https://get.docker.com -o get-docker.sh
 ```
-Then run:
+Then install it:
 ```terminal
 sudo sh get-docker.sh
 ```
