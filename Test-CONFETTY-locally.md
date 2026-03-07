@@ -17,8 +17,8 @@ Please ensure that you have completed the steps in the [**Requirements, Installa
 2. After the installation:
    - Pin the MetaMask extension to the browser toolbar to facilitate its use.
    - Open MetaMask.
-   - Click **"I have an existing wallet"**.
-   - Select **"Import using Secret Recovery Phrase"**.
+   - Click **I have an existing wallet**.
+   - Select **Import using Secret Recovery Phrase**.
 
 3. Use the following **Secret Recovery Phrase**:
 
@@ -98,7 +98,7 @@ http://localhost:8081/ChorChain/
 
 On the CONFETTY webpage:
 
-1. Go to the **"Sign up or Create account"** section.
+1. Go to the **Sign up or Create account** section.
 2. Paste the copied Ethereum address.
 3. Then go to the **Login** section and log in.
 
