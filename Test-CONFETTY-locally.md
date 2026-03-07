@@ -147,7 +147,7 @@ A new process instance is now created.
 
 ### Subscribe Participants to Roles
 
-Each participant must subscribe to their role in the choreography.
+Each participant must subscribe to their role in the process.
 
 #### Radiology
 
@@ -162,11 +162,11 @@ Since you are currently logged in as **Radiology**:
 
 To assign the remaining roles, you must switch MetaMask accounts and log in again with the new account.
 
-1. Go to:
+1. Go back to:
 
-```
-http://localhost:8081/ChorChain/
-```
+    ```
+    http://localhost:8081/ChorChain/
+    ```
 
 Then:
 
@@ -211,7 +211,7 @@ After these steps, the process instance is deployed on chain.
 
 ### Execute the Process
 
-The choreography can now be executed.
+The process can now be executed.
 
 ---
 
@@ -221,7 +221,7 @@ The choreography can now be executed.
 2. Go to the **Execution Page**.
 3. Select the correct BPMN instance.
 
-You will see the choreography diagram and the currently enabled action.
+You will see the BPMN choreography and the currently enabled action.
 
 The **Patient** can send the message:
 
@@ -277,7 +277,7 @@ Since this message is evaluated by an **XOR gateway**, it should not be encrypte
 
 ### Continue the Execution
 
-By repeating the same pattern (switching accounts and executing the enabled actions), the entire choreography can be executed until completion.
+By repeating the same pattern (switching accounts and executing the enabled actions), the entire process can be executed until completion.
 
 ---
 
