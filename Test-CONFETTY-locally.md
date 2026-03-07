@@ -1,6 +1,6 @@
 This Wiki page contains the steps required to test CONFETTY locally through the frontend web application.
 
-In this section, we explain how to execute the **Running Example** presented in the paper.
+We explain how to execute the **Running Example** presented in the paper.
 
 Please ensure that you have completed the steps in the [**Requirements, Installation, and Preliminary Operations section**](https://github.com/Process-in-Chains/CONFETTY/wiki/Requirements,-installation-and-preliminary-operations) before proceeding with the tests.
 
