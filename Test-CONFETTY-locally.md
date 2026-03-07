@@ -1,4 +1,6 @@
-This Wiki page contains the steps to test CONFETTY locally. In this section, we explain how to execute the **Running Example** presented in the paper.
+This Wiki page contains the steps to test CONFETTY locally.
+
+In this section, we explain how to execute the **Running Example** presented in the paper.
 
 Please ensure that you have completed the steps in the [**Requirements, Installation, and Preliminary Operations section**](https://github.com/Process-in-Chains/CONFETTY/wiki/Requirements,-installation-and-preliminary-operations) before proceeding with the tests.
 
