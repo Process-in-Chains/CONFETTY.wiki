@@ -36,7 +36,7 @@ You will see a list of generated accounts. In the CONFETTY framework, they are u
 
 - **Account 0**: Default CONFETTY account.
 - **Accounts 1–4**: Used as **Certifiers**.
-- **Account 5 onward** can be used as participants.
+- **Account 5 onward** can be used as process participants.
 
 In this setup, based on the running example described in the paper, the following accounts are used (as indicated by the MetaMask labels in parentheses):
 
