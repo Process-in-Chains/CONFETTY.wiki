@@ -12,13 +12,16 @@ The CONFETTY Evaluation Tool runs a series of tests that analyze gas costs and e
 ## Initialize the Framework
 
 If your CONFETTY container is not running, execute:
-    ```
-    docker start confetty_container
-    ```
-    Then enter the container:
-    ```
-    docker exec -it confetty_container bash
-    ```
+
+```
+docker start confetty_container
+```
+
+Then enter the container:
+
+```
+docker exec -it confetty_container bash
+```
 
 At this stage, you should see a terminal prompt as `root` inside the container.
 
