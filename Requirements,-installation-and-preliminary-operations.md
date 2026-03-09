@@ -36,7 +36,7 @@ At this stage, you should see a prompt as `root` inside the container.
 
 > **Note:**  
 > To run a previously created container again, execute `docker start confetty_container`, then run `docker exec -it confetty_container bash`.  
-> This allows you to open multiple independent consoles within the same container.
+> The command `docker exec -it confetty_container bash` allows you to open multiple independent consoles within the same container.
 
 ---
 
