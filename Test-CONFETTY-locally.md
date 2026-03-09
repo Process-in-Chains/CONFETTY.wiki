@@ -6,47 +6,6 @@ Please ensure that you have completed the steps in the [**Requirements, Installa
 
 ---
 
-## MetaMask Installation
-
-1. Install the MetaMask browser extension:
-
-    ```
-    https://metamask.io/download
-    ```
-
-2. After the installation:
-   - Pin the MetaMask extension to the browser toolbar to facilitate its use.
-   - Open MetaMask.
-   - Click **I have an existing wallet**.
-   - Select **Import using Secret Recovery Phrase**.
-
-3. Use the following **Secret Recovery Phrase**:
-
-    ```
-    control pulse code indoor off imitate uncover lesson fragile isolate fault blast
-    ```
-
-    > **Note:** 
-    >Later, Ganache will be started using the same Secret Recovery Phrase. 
-    >This ensures that the accounts generated in MetaMask match those funded with ETH in the local blockchain.
-
-4. Set up a password, complete the setup, and open the wallet.
-
-You will see a list of generated accounts. In the CONFETTY framework, they are used as follows:
-
-- **Account 0**: Default CONFETTY account.
-- **Accounts 1–4**: Used as **Certifiers**.
-- **Account 5 onward**: can be used as process participants.
-
-In this setup, based on the Running Example described in the paper, the following accounts are used (as indicated by the MetaMask labels in parentheses):
-
-  - **Account 6** → Radiology  
-  - **Account 7** → Patient  
-  - **Account 8** → Ward  
-  - **Account 9** → Insurance
-
----
-
 ## Initialize the Framework
 
 If your CONFETTY container is not running, execute:
@@ -80,27 +39,100 @@ This script automatically performs the following operations:
 
 ---
 
+## MetaMask Installation
+
+1. Install the MetaMask browser extension:
+
+```
+https://metamask.io/download
+```
+
+2. After the installation:
+
+- Pin the MetaMask extension to the browser toolbar to facilitate its use.
+- Open MetaMask.
+- Click **I have an existing wallet**.
+- Select **Import using Secret Recovery Phrase**.
+
+3. Use the following **Secret Recovery Phrase**:
+
+```
+control pulse code indoor off imitate uncover lesson fragile isolate fault blast
+```
+
+> **Note:**  
+> Ganache is started using the same Secret Recovery Phrase.  
+> This ensures that the accounts generated in MetaMask match those funded with ETH in the local blockchain.
+
+4. Set up a password, complete the setup, and open the wallet.
+
+You will see a list of generated accounts. In the CONFETTY framework, they are used as follows:
+
+- **Account 0**: Default CONFETTY account.
+- **Accounts 1–4**: Used as **Certifiers**.
+- **Account 5 onward**: can be used as process participants.
+
+In this setup, based on the Running Example described in the paper, the following accounts are used (as indicated by the MetaMask labels in parentheses):
+
+- **Account 6** → Radiology  
+- **Account 7** → Patient  
+- **Account 8** → Ward  
+- **Account 9** → Insurance
+
+---
+
+## Add Ganache Network to MetaMask
+
+1. Open the **MetaMask** extension in your browser.
+
+2. Open the network menu:
+
+- Click the **menu icon** (top right).
+- Go to **Networks**.
+- Click **Add a custom network**.
+
+3. Configure the network with the following parameters:
+
+```
+Network name: Ganache
+RPC URL: http://0.0.0.0:7545
+Chain ID: 1337
+Currency symbol: ETH
+```
+
+4. Click **Save**.
+
+MetaMask will now include the local network provided by **Ganache**.
+
+---
+
 ## Frontend Execution
 
-Once the framework has been initialized, you can interact with CONFETTY through the frontend.
+Once the framework has been initialized and MetaMask is set up, you can interact with CONFETTY through the frontend.
 
-Open your browser and navigate to:
+### Login as Radiology
+
+1. Open the CONFETTY frontend at:
 
 ```
 http://localhost:8081/ChorChain/
 ```
 
-### Login as Radiology
+2. MetaMask will display a **connection request popup**.  
+Click **Connect**.
 
-1. Open **MetaMask**.
-2. From the account selector (top left), choose **Account 6 (Radiology)**.
-3. Copy the Ethereum address of this account.
+3. From the account selector in MetaMask (top left), choose Account 6 (Radiology).
 
-On the CONFETTY webpage:
+4. MetaMask will display a confirmation popup **at the bottom** asking to connect **Account 6** to `localhost:8081`.
+Confirm the connection.
 
-1. Go to the **Sign up or Create account** section.
-2. Paste the copied Ethereum address.
-3. Then go to the **Login** section and log in.
+5. Copy the **Ethereum address** of **Account 6 (Radiology)**.
+
+6. On the CONFETTY webpage:
+
+- Go to the **Sign up or Create account** section.
+- Paste the copied Ethereum address.
+- Then go to the **Login** section and log in.
 
 After logging in, you will see three main sections at the top of the interface:
 
@@ -164,18 +196,24 @@ To assign the remaining roles, you must switch MetaMask accounts and log in agai
 
 1. Go back to:
 
-    ```
-    http://localhost:8081/ChorChain/
-    ```
-
-Then:
+```
+http://localhost:8081/ChorChain/
+```
 
 2. In **MetaMask**, select the account corresponding to the participant you want to register (for example **Account 7 (Patient)**).
-3. Perform **Sign up** again using the new Ethereum address.
-4. Log in to the frontend.
-5. Open the previously created model instance.
-6. Subscribe to the **Patient** role.
-7. Sign the MetaMask transaction.
+
+3. MetaMask will display a confirmation popup **at the bottom** asking to connect **Account 7** to `localhost:8081`.
+   Confirm the connection.
+
+4. Perform **Sign up** again using the new Ethereum address.
+
+5. Log in to the frontend.
+
+6. Open the previously created model instance.
+
+7. Subscribe to the **Patient** role.
+
+8. Sign the MetaMask transaction.
 
 ---
 
@@ -217,7 +255,14 @@ The process can now be executed.
 
 #### Step 1: Patient sends the medical prescription
 
-1. Switch to **Account 7 (Patient)** by going back to ```http://localhost:8081/ChorChain/``` and logging in with the correct account.
+1. Switch to **Account 7 (Patient)** by going back to
+
+```
+http://localhost:8081/ChorChain/
+```
+
+and logging in with the correct account.
+
 2. Go to the **Execution Page**.
 3. Select the correct BPMN instance.
 
@@ -240,7 +285,14 @@ To do this:
 
 #### Step 2: Radiology reads the message
 
-1. Switch to **Account 6 (Radiology)** by going back to ```http://localhost:8081/ChorChain/``` and logging in with the correct account.
+1. Switch to **Account 6 (Radiology)** by going back to
+
+```
+http://localhost:8081/ChorChain/
+```
+
+and logging in with the correct account.
+
 2. Go to the **Execution Page**.
 3. Select the correct instance.
 
@@ -263,7 +315,14 @@ Remember to select **Encrypted** before sending the message to limit the number 
 
 #### Step 3: Ward processes the request
 
-1. Switch to **Account 8 (Ward)** by going back to ```http://localhost:8081/ChorChain/``` and logging in with the correct account.
+1. Switch to **Account 8 (Ward)** by going back to
+
+```
+http://localhost:8081/ChorChain/
+```
+
+and logging in with the correct account.
+
 2. Go to the **Execution Page**.
 3. Select the correct instance.
 
@@ -285,4 +344,4 @@ By repeating the same pattern (switching accounts and executing the enabled acti
 
 The scenario presented here illustrates the **Running Example** described in the paper.
 
-Feel free to test CONFETTY with any BPMN choreography of your choice by importing or drawing different models.:)
+Feel free to test CONFETTY with any BPMN choreography of your choice by importing or drawing different models.
