@@ -1,6 +1,6 @@
 This Wiki page contains the steps to test CONFETTY performance locally through automatic scripts.
 
-Please ensure that you have completed the steps in the [**Requirements, Installation, and Preliminary Operations section**](https://github.com/Process-in-Chains/CONFETTY/wiki/Requirements,-installation-and-preliminary-operations) before proceeding with the tests.
+Please ensure that you have completed the steps in the [**Requirements, installation, and preliminary operations section**](https://github.com/Process-in-Chains/CONFETTY/wiki/Requirements,-installation-and-preliminary-operations) before proceeding with the tests.
 
 ## Overview
 
@@ -9,7 +9,7 @@ The CONFETTY Evaluation Tool runs a series of tests that analyze gas costs and e
 - **Synthesis tests** including parallel split, parallel split & join, exclusive split, and exclusive split & join.
 - A test with three state-of-the-art processes.
 
-## Initialize the Framework
+## Initialize the framework
 
 If your CONFETTY container is not running, execute:
 
@@ -37,7 +37,7 @@ This script automatically performs the following operations:
 - Starts **IPFS**.
 - Builds and starts the frontend server **Tomcat**.
 
-## Python Tests
+## Python tests
 
 To execute the Python scripts, open another console in the Docker container:
 
@@ -58,57 +58,57 @@ Here you will find the `test_Auto.py` script. This script will:
 
 The following section lists the possible tests to execute.
 
-### Test Cases
+### Test cases
 
-1. **Number of Writing Participants X-ray Test (2 to 10 participants):**
+1. **Number of writing participants x-ray test (2 to 10 participants):**
 
    ```bash
    python3.7 test_Auto.py -t1
    ```
 
-2. **Message Size Dimension X-ray Test (x1 to x9):**
+2. **Message size dimension x-ray test (x1 to x9):**
 
    ```bash
    python3.7 test_Auto.py -t2
    ```
 
-3. **Process Size Dimension X-ray Test (x1 to x10):**
+3. **Process size dimension x-ray test (x1 to x10):**
 
    ```bash
    python3.7 test_Auto.py -t3
    ```
 
-4. **Parallel Split Synth Test (x1 to x10):**
+4. **Parallel split synth test (x1 to x10):**
 
    ```bash
    python3.7 test_Auto.py -t4
    ```
 
-5. **Parallel Split and Join Synth Test (x1 to x10):**
+5. **Parallel split and join synth test (x1 to x10):**
 
    ```bash
    python3.7 test_Auto.py -t5
    ```
 
-6. **Exclusive Split Synth Test (x1 to x10):**
+6. **Exclusive split synth test (x1 to x10):**
 
    ```bash
    python3.7 test_Auto.py -t6
    ```
 
-7. **Exclusive Split and Join Synth Test (x1 to x10):**
+7. **Exclusive split and join synth test (x1 to x10):**
 
    ```bash
    python3.7 test_Auto.py -t7
    ```
 
-8. **Three State-of-the-Art Processes Test:**
+8. **Three state-of-the-art process tests:**
 
    ```bash
    python3.7 test_Auto.py -t8
    ```
 
-9. **Default Execution:**
+9. **Default execution:**
 
    Without any `-t` input, the script will execute 5 times the default X-ray Test:
 
@@ -116,7 +116,7 @@ The following section lists the possible tests to execute.
    python3.7 test_Auto.py
    ```
 
-10. **Execute All Tests Together:**
+10. **Execute all tests together:**
 
     Run the following command to execute all tests sequentially.  
     **Note:** This process will take approximately **3 hours** (i7-13700h, 32 GB RAM).
