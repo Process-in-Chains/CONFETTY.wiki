@@ -6,7 +6,7 @@ Please ensure that you have completed the steps in the [**Requirements, installa
 
 ---
 
-## Initialize the Framework
+## Initialize the framework
 
 If your CONFETTY container is not running, execute:
 
@@ -39,7 +39,7 @@ This script automatically performs the following operations:
 
 ---
 
-## MetaMask Installation
+## MetaMask installation
 
 1. Install the MetaMask browser extension:
 
@@ -81,7 +81,7 @@ In this setup, based on the Running Example described in the paper, the followin
 
 ---
 
-## Add Ganache Network to MetaMask
+## Add Ganache network to MetaMask
 
 1. Open the **MetaMask** extension in your browser.
 
@@ -106,7 +106,7 @@ MetaMask will now include the local network provided by **Ganache**.
 
 ---
 
-## Frontend Execution
+## Frontend execution
 
 Once the framework has been initialized and MetaMask is set up, you can interact with CONFETTY through the frontend.
 
@@ -142,7 +142,7 @@ After logging in, you will see three main sections at the top of the interface:
 
 ---
 
-### Import the Running Example Model
+### Import the running example model
 
 To execute the running example described in the paper, go to:
 
@@ -165,7 +165,7 @@ Go to the **Modeler** page in the frontend.
 
 ---
 
-### Create a Process Instance
+### Create a process instance
 
 1. Go to the **Home Page**.
 2. On the left side, you will see the name of your model.
@@ -177,7 +177,7 @@ A new process instance is now created.
 
 ---
 
-### Subscribe Participants to Roles
+### Subscribe participants to toles
 
 Each participant must subscribe to their role in the process.
 
@@ -190,7 +190,7 @@ Since you are currently logged in as **Radiology**:
 
 ---
 
-### Switching Accounts in MetaMask
+### Switching accounts in MetaMask
 
 To assign the remaining roles, you must switch MetaMask accounts and log in again with the new account.
 
@@ -217,7 +217,7 @@ http://localhost:8081/ChorChain/
 
 ---
 
-#### Ward and Insurance
+#### Ward and insurance
 
 Repeat the same **account switching procedure** for the remaining roles:
 
@@ -226,7 +226,7 @@ Repeat the same **account switching procedure** for the remaining roles:
 
 ---
 
-### Complete the Instance
+### Complete the instance
 
 After all roles have subscribed, a new button will appear:
 
@@ -247,7 +247,7 @@ After these steps, the process instance is deployed on chain.
 
 ---
 
-### Execute the Process
+### Execute the process
 
 The process can now be executed.
 
@@ -334,13 +334,13 @@ Since this message is evaluated by an **XOR gateway**, it should not be encrypte
 
 ---
 
-### Continue the Execution
+### Continue the execution
 
 By repeating the same pattern (switching accounts and executing the enabled actions), the entire process can be executed until completion.
 
 ---
 
-## Experiment with Other BPMN Processes
+## Experiment with other BPMN choreographies
 
 The scenario presented here illustrates the **Running Example** described in the paper.
 
