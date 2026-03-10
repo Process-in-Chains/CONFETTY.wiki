@@ -332,6 +332,9 @@ Then, it can send the `accepted` message. The **Encrypted** checkbox must be lef
 
 Since this message is evaluated by an **XOR gateway**, it should not be encrypted.
 
+> **Note:**  
+> The messages that should be evaluated by the gateways should be non-encrypted.
+
 ---
 
 ### Continue the execution
