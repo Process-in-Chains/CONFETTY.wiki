@@ -131,7 +131,7 @@ Confirm the connection.
 6. On the CONFETTY webpage:
 
 - Go to the **Sign up or Create account** section.
-- Paste the copied Ethereum address.
+- Paste the copied Ethereum address and sign up.
 - Then go to the **Login** section and log in.
 
 After logging in, you will see three main sections at the top of the interface:
