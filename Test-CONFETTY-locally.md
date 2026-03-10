@@ -241,7 +241,7 @@ Complete instance
 You will be asked to sign two blockchain transactions in MetaMask.
 
 > **Note:**  
-> In this table it is also possible to add additional readers (for example the **Ministry of Health**) by clicking **Add reader**.
+> In this table it is also possible to add additional auditors (for example the **Ministry of Health**) by clicking **Add reader**.
 
 After these steps, the process instance is deployed on chain.
 
