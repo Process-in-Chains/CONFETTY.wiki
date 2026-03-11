@@ -177,7 +177,7 @@ A new process instance is now created.
 
 ---
 
-### Subscribe participants to toles
+### Subscribe participants to roles
 
 Each participant must subscribe to their role in the process.
 
