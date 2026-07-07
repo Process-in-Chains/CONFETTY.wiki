@@ -100,6 +100,9 @@ Chain ID: 1337
 Currency symbol: ETH
 ```
 
+> **Note:**  
+> If `http://0.0.0.0:7545` does not work, try using `http://127.0.0.1:7545` instead.
+
 4. Click **Save**.
 
 MetaMask will now include the local network provided by **Ganache**.
