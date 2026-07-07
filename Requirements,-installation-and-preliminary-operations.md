@@ -40,7 +40,7 @@ At this stage, you should see a prompt as `root` inside the container.
 
 ---
 
-👉 You're all set!
+You're all set!
 
 - [Test CONFETTY locally](https://github.com/Process-in-Chains/CONFETTY/wiki/Test-CONFETTY-locally)
 - [Run performance tests](https://github.com/Process-in-Chains/CONFETTY/wiki/Run-performance-tests)
